@@ -1,2 +1,7 @@
-# demo-el-placer-de-sonreir
-Demo web para El Placer De Sonreir — diseñada por eterlab.
+# El Placer De Sonreir
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
